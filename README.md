@@ -1,5 +1,9 @@
 # Visium analysis with the SpliZ / ReadZS
 
+This repository contains the code associated with the following publication:
+
+Olivieri JE and Salzman J. Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation. eLife. https://doi.org/10.7554/eLife.87211
+
 ## Step 1: Download data
 
 All the Visium data I've downloaded is here: `/oak/stanford/groups/horence/JuliaO/data/visium/`. I copied the "batch download" commands from https://www.10xgenomics.com/resources/datasets/ and ran them in sherlock (separately for each sample). Key files are:
